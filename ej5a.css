@@ -1,0 +1,39 @@
+#pixel{
+	font-size:40px
+}
+#small{
+	font-size:small
+}
+
+#medium{
+	font-size:medium
+}
+
+#large{
+	font-size:large
+}
+
+#xl{
+	font-size:xx-large
+}
+
+#xxs{
+	font-size:xx-small
+}
+
+#p{
+	font-size:20%
+}
+
+#m{
+	font-size:80%
+}
+
+#g{
+	font-size:200%
+}
+
+#xg{
+	font-size:300%
+}
+
